@@ -4,6 +4,10 @@ Question: can an iPhone app let someone write a post with no signal and get it p
 
 An iPhone app, a Swift package and a small feed server for the Mac.
 
+A two-minute explanation, with sound:
+
+https://github.com/user-attachments/assets/16f1c50b-47c5-4cf0-bd19-0167f29595a6
+
 1. **Offline post.** Write a post with no signal. It is signed and saved on the phone and shown as "Waiting to send". When signal returns it is published once, including when the app is not running.
 2. **Hand-off to a nearby phone.** If your phone has no signal but a phone next to you does, the post travels to it over Bluetooth LE and that phone publishes it, still under your signature.
 
@@ -83,7 +87,7 @@ App: open `NearbyRelay.xcodeproj`, pick a phone, Run. iOS 17 or later. On first 
 
 ## Demo video
 
-`Demo/nearby-relay-demo.mp4` explains the experiment in under two minutes: animated diagrams plus a recording of the app in the iPhone simulator. `python3 Demo/make_video.py` rebuilds it (needs Pillow and ffmpeg). `python3 Demo/make_video.py voice` adds narration with ElevenLabs; it reads `ELEVENLABS_API_KEY` from the environment or from `~/.marketing-toolkit/keys.json`.
+The video at the top explains the experiment in two minutes: animated diagrams plus a recording of the app in the iPhone simulator. `python3 Demo/make_video.py` rebuilds it as `Demo/nearby-relay-demo.mp4` (needs Pillow and ffmpeg). `python3 Demo/make_video.py voice` adds narration with ElevenLabs; it reads `ELEVENLABS_API_KEY` from the environment or from `~/.marketing-toolkit/keys.json`.
 
 ## Test plan
 
