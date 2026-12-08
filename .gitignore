@@ -1,0 +1,11 @@
+.DS_Store
+.build/
+build/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+feed-data.json
+
+# Demo video outputs: rebuilt by Demo/make_video.py
+Demo/nearby-relay-demo.mp4
+Demo/voice/
