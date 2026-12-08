@@ -87,7 +87,7 @@ App: open `NearbyRelay.xcodeproj`, pick a phone, Run. iOS 17 or later. On first 
 
 ## Demo video
 
-The video at the top explains the experiment in two minutes: animated diagrams plus a recording of the app in the iPhone simulator. `python3 Demo/make_video.py` rebuilds it as `Demo/nearby-relay-demo.mp4` (needs Pillow and ffmpeg). `python3 Demo/make_video.py voice` adds narration with ElevenLabs; it reads `ELEVENLABS_API_KEY` from the environment or from `~/.marketing-toolkit/keys.json`.
+The video at the top explains the experiment in two minutes: animated diagrams plus a recording of the app in the iPhone simulator. `python3 Demo/make_video.py` rebuilds it as `Demo/nearby-relay-demo.mp4` (needs Pillow and ffmpeg). `python3 Demo/make_video.py voice` adds narration with ElevenLabs; it reads `ELEVENLABS_API_KEY` from the environment.
 
 ## Test plan
 
@@ -140,3 +140,7 @@ Found while testing on phones (8 Dec 2026):
 - After the server address was corrected, posts queued under the old address stayed stuck for minutes, because the app would not start a second upload while the old one was still with iOS. Fixed: an upload going to an old address is now cancelled and sent again. Checked in the simulator, not yet on a phone.
 
 Still to do: clean timings for the hand-off, and steps 10–12 (out of range and back, both offline, a locked phone).
+
+## Licence
+
+MIT. See `LICENSE`.
